@@ -1,0 +1,5 @@
+Overlapping country-years: 768
+Matched Level 1 shares: 7,680
+Median absolute gap: 0.00001529 percentage points
+Maximum absolute gap: 0.02017375 percentage points (('EU27_2020', 2024), GF10)
+Gaps greater than 0.1 percentage point: 0
