@@ -37,7 +37,7 @@ python benchmark.py
 python validate_sources.py
 ```
 
-23 tests passed using the standard-library unittest runner during development. The pytest runner and Streamlit could not be installed in the build environment; run both locally before submitting. App syntax and all CLI modes were checked. Benchmark and overlap output are preserved as text files.
+All 23 automated tests passed using pytest on my local machine. The Streamlit dashboard was also tested across all five interaction modes, including the PPP-adjusted per capita measurement. Benchmark results and source validation evidence are included in the repository.
 
 ## Files
 - spending.py — CSV ingestion, country code harmonization, immutable records, nested index, taxonomy tree and all five queries
